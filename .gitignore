@@ -1,0 +1,10 @@
+# Python et Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Fichiers locaux, à ne pas publier
+CLAUDE.md
+.vscode/
+.DS_Store
+Thumbs.db
