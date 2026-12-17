@@ -54,7 +54,7 @@ J’ai utilisé Claude (Anthropic) et Claude Code dans VS Code comme assistants 
 - Comprendre les graphiques et les résultats des tests statistiques.
 - Améliorer la qualité du code et vérifier le bon fonctionnement du notebook.
 
-L’IA a également proposé un brouillon initial de l’analyse. Les interprétations finales et les conclusions ont été retravaillées et rédigées personnellement à partir de ma compréhension des résultats.
+Les interprétations finales et les conclusions ont été retravaillées et rédigées personnellement à partir de ma compréhension des résultats.
 
 ## Sources
 
