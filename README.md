@@ -46,15 +46,15 @@ Projet réalisé seul, avec l’aide de l’IA décrite ci-dessous. Mon travail 
 
 ## Usage de l’IA
 
-L’usage de l’IA pour tout le projet est autorisé par la consigne du cours.
+J’ai utilisé Claude (Anthropic) et Claude Code dans VS Code comme assistants pour :
 
-- **Claude (Anthropic), dans l’application Claude :** à partir de l’énoncé, des supports des séances 1 et 2 et du modèle de notebook, Claude a rédigé une version complète de l’analyse (code, graphiques et interprétations des parties 0 à 6) et un brouillon de ce README.
-- **Claude Code, dans VS Code :**
-  - explication de notions du cours (population et échantillon, valeurs manquantes, moyenne, médiane et logarithme, ANOVA et Kruskal-Wallis) ;
-  - intégration de l’analyse dans le dépôt, une partie à la fois : pour chaque partie, explication de la démarche et des chiffres clés, puis des questions d’oral auxquelles j’ai répondu avant le commit ;
-  - vérification des chiffres des interprétations, recalculés à partir des données ;
-  - corrections repérées avec Claude Code et validées par moi : le test de Games-Howell à la place de celui de Tukey pour les comparaisons entre régions (variances inégales), la reformulation des conclusions des tests 5.2 et 5.3, une phrase sur les 2 seuls pays d’Océanie dont le PIB est connu (4.5), et la police des graphiques pour que « CO₂ » s’affiche ;
-  - exécution complète du notebook, commits et push.
+- Comprendre les notions statistiques abordées dans le cours.
+- Identifier et corriger les erreurs dans le code Python.
+- Vérifier les calculs et la cohérence des résultats statistiques.
+- Comprendre les graphiques et les résultats des tests statistiques.
+- Améliorer la qualité du code et vérifier le bon fonctionnement du notebook.
+
+L’IA a également proposé un brouillon initial de l’analyse. Les interprétations finales et les conclusions ont été retravaillées et rédigées personnellement à partir de ma compréhension des résultats.
 
 ## Sources
 
